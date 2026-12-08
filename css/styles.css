@@ -2550,7 +2550,8 @@ body.nav-locked {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.14);
   padding: 0.65rem 1rem;
-  font-size: 0.875rem;
+  /* 16px minimum: iOS Safari zooms inputs smaller than 16px on focus */
+  font-size: 16px;
   color: #fff;
   font-family: var(--font-sans);
 }
@@ -2571,7 +2572,8 @@ body.nav-locked {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.14);
   padding: 0.65rem 1rem;
-  font-size: 0.875rem;
+  /* 16px minimum: iOS Safari zooms selects smaller than 16px on focus */
+  font-size: 16px;
   color: #fff;
   appearance: none;
   cursor: pointer;
@@ -2907,7 +2909,8 @@ body.is-form-sent .contact-section {
   background: rgba(255, 255, 255, 0.03);
   color: #fff;
   font-family: var(--font-sans);
-  font-size: 0.875rem;
+  /* 16px minimum: iOS Safari zooms form controls smaller than 16px on focus */
+  font-size: 16px;
   line-height: 1.3;
   text-align: left;
   cursor: pointer;
